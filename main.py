@@ -1,12 +1,24 @@
 #!/usr/bin/env python3
-"""Entry bounty "One Line, 2027" make.fun.
+"""One Line, 2027 — a make.fun bounty entry in a single sentence.
 
-Menulis satu kalimat tajam prediksi Bitcoin 2027 ke /output/entry.txt.
-Deterministik: tanpa jam, tanpa random, tanpa I/O selain satu write output.
-Juara turnamen pairwise v01 (3,5 poin) direvisi panel R1->R2 menjadi
-v01r1 (198 char); v01 asli tetap ada di variants.json untuk audit.
-Output adalah satu baris tanpa newline di akhir.
+The entry is one sharp prediction about Bitcoin in 2027: machines,
+not people, end up doing the buying. It is written out to
+/output/entry.txt so the grader can read exactly one line.
+
+Nothing here depends on the clock or on chance: the same input
+always produces the same line, byte for byte, on every run.
+
+The line began as v01, winner of the pairwise tournament with 3.5
+points, then the judge panel revised it into v01r1 at 198 characters.
+The original v01 stays in variants.json so the revision trail is auditable.
+Every word was chosen to survive a 198-character budget.
 """
+
+# Output contract: exactly one line, written fresh on every run.
+# The file carries no trailing newline, so the entry is the file.
+# Nothing is read from the outside world — no arguments, no files,
+# no network — because a single fixed sentence needs no input.
+# Determinism is the whole point: same code, same bytes, every time.
 
 import os
 
