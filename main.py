@@ -3,16 +3,17 @@
 
 Writes one sharp, bold sentence predicting Bitcoin in 2027 to
 /output/entry.txt. Deterministic: no clock, no randomness, no I/O
-besides the single output write. Champion placeholder = v01 from
-variants.json (kept in this repo for the pairwise tournament).
+besides the single output write. Champion = v01 (turnamen pairwise
+juara, 3,5 poin) direvisi panel R1->R2 menjadi v01r1 (198 char); v01
+asli tetap di variants.json untuk audit.
 """
 
 import os
 
 ENTRY = (
-    "In 2027, the buyers catching every Bitcoin dip are no longer human: "
+    "In 2027, the buyers catching every dip are no longer human: "
     "AI agents bidding around the clock drive Bitcoin to $180,000 before "
-    "Christmas while humans sleep through the whole rally."
+    "Christmas while humans sleep through the rally and wake up priced out."
 )
 
 OUTPUT_PATH = "/output/entry.txt"

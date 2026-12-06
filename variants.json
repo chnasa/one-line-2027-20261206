@@ -113,6 +113,12 @@
       "notes": "AI-sentris, mekanisme: model prediksi > analis, payoff: pasar ikut ramalan tak terpahami",
       "text": "In 2027, AI models predict Bitcoin better than any analyst alive, and the market stops listening to humans entirely, moving $180,000 Bitcoin on a forecast no human alive can ever explain.",
       "chars": 187
+    },
+    {
+      "id": "v01r1",
+      "text": "In 2027, the buyers catching every dip are no longer human: AI agents bidding around the clock drive Bitcoin to $180,000 before Christmas while humans sleep through the rally and wake up priced out.",
+      "notes": "Revisi panel R1->R2 dari juara v01: payoff akhir memanfaatkan angka $180.000 ('wake up priced out'); 'every Bitcoin dip' dipersingkat jadi 'every dip' agar muat 200 char.",
+      "dimension": "payoff akhir"
     }
   ]
 }
