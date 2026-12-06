@@ -1,0 +1,118 @@
+{
+  "bounty": "u-coral-puffin-64-5894-one-line-2027-20187d89",
+  "placeholder_champion": "v01",
+  "variants": [
+    {
+      "id": "v01",
+      "dimension": "btc-180k-ai-agents-buy-dips",
+      "notes": "BTC $180k, mekanisme: AI agents beli dip 24/7, payoff: manusia tidur melewati rally",
+      "text": "In 2027, the buyers catching every Bitcoin dip are no longer human: AI agents bidding around the clock drive Bitcoin to $180,000 before Christmas while humans sleep through the whole rally.",
+      "chars": 189
+    },
+    {
+      "id": "v02",
+      "dimension": "btc-250k-pension-flows",
+      "notes": "BTC $250k, mekanisme: arus dana pensiun, payoff: rally tak terjangkau kedua kalinya",
+      "text": "In 2027, pension funds that once laughed at Bitcoin quietly buy $250,000 Bitcoin instead, and the crash everyone waited for becomes the rally nobody can afford to miss a second time in five years.",
+      "chars": 196
+    },
+    {
+      "id": "v03",
+      "dimension": "gold-6000-central-banks",
+      "notes": "gold $6.000, mekanisme: bank sentral borong, payoff: uang kertas minta maaf",
+      "text": "In 2027, central banks buy gold faster than mines can dig it, pushing gold past $6,000 an ounce in a single record year while paper money apologises for a century of promises it never kept.",
+      "chars": 189
+    },
+    {
+      "id": "v04",
+      "dimension": "gold-5000-safe-haven-flip",
+      "notes": "gold $5.000, mekanisme: safe haven tanpa kiamat, twist: pengejek bayar sewa",
+      "text": "In 2027, gold hits $5,000 an ounce not because the world ends but because it does not, and savers who mocked shiny rocks end up paying monthly rent to the neighbours who kept theirs all along.",
+      "chars": 192
+    },
+    {
+      "id": "v05",
+      "dimension": "ai-agents-outnumber-traders",
+      "notes": "AI-sentris, mekanisme: 10:1 agen vs manusia, angka: BTC gerak $10.000/sore",
+      "text": "In 2027, AI agents outnumber human traders ten to one, and Bitcoin moves $10,000 in an afternoon because a thousand agents all read the same headline at the same second and agree at once.",
+      "chars": 187
+    },
+    {
+      "id": "v06",
+      "dimension": "ai-agents-own-wallets",
+      "notes": "AI-sentris, mekanisme: agen punya wallet + gaji manusia, twist: bos bukan manusia",
+      "text": "In 2027, AI agents hold their own Bitcoin wallets, earn their own fees, and hire humans by the hour, leaving people to discover that being the boss was never really the job they applied for.",
+      "chars": 190
+    },
+    {
+      "id": "v07",
+      "dimension": "btc-126k-ath-reclaim",
+      "notes": "BTC ATH $126.210, mekanisme: reclaim 1 minggu, payoff: penjual crash $43k menjelaskan chart",
+      "text": "In 2027, Bitcoin reclaims its $126,210 all-time high in a single week, and the traders who sold the December crash at $43,000 spend the rest of the year explaining that chart to their wives.",
+      "chars": 190
+    },
+    {
+      "id": "v08",
+      "dimension": "gold-5500-jewellers-hoard",
+      "notes": "gold $5.500, mekanisme: toko perhiasan menimbun, payoff: cincin = brankas",
+      "text": "In 2027, jewellers stop selling gold and start hoarding it as gold passes $5,500 an ounce, turning every wedding ring on Earth into a small vault you can wear on one finger and never take off.",
+      "chars": 192
+    },
+    {
+      "id": "v09",
+      "dimension": "btc-100k-halving-scarcity",
+      "notes": "BTC $100k, mekanisme: kelangkaan pasca-halving, payoff: scarcity kalahkan white paper",
+      "text": "In 2027, Bitcoin crosses $100,000 for good because the halving left too few new coins for too many buyers, and scarcity finally does what a thousand white papers never could do on their own.",
+      "chars": 190
+    },
+    {
+      "id": "v10",
+      "dimension": "ai-cost-collapse",
+      "notes": "AI-sentris, mekanisme: biaya AI /100x, payoff: pelanggan miliki model + simpan kembalian",
+      "text": "In 2027, AI gets a hundred times cheaper to run, and the companies that charged rent for every token discover their customers now own the model outright and keep the change for good, every month.",
+      "chars": 195
+    },
+    {
+      "id": "v11",
+      "dimension": "btc-200k-nation-states",
+      "notes": "BTC $200k, mekanisme: 3 negara tambah neraca, twist: pemerintah beli aset yang diperingatkan",
+      "text": "In 2027, three more nations put Bitcoin on their balance sheets, and Bitcoin reaches $200,000 because governments finally buy the very asset they spent a full decade warning everyone about.",
+      "chars": 189
+    },
+    {
+      "id": "v12",
+      "dimension": "gold-7000-dollar-doubt",
+      "notes": "gold $7.000, mekanisme: keraguan dolar, payoff: jawaban = koin seukuran thumbnail",
+      "text": "In 2027, gold quietly touches $7,000 an ounce as savers stop asking what the dollar is worth and start asking what it is for, and the answer now fits in a coin the size of your thumbnail.",
+      "chars": 187
+    },
+    {
+      "id": "v13",
+      "dimension": "ai-hires-humans",
+      "notes": "AI-sentris, mekanisme: agen posting tugas + bayar BTC, twist: wawancara bagian mudah",
+      "text": "In 2027, the best-paying job in AI is being hired by an AI: agents post tasks, set the rate, and pay in Bitcoin, while humans learn that the job interview was the easy part of the whole deal.",
+      "chars": 191
+    },
+    {
+      "id": "v14",
+      "dimension": "btc-150k-bank-custody",
+      "notes": "BTC $150k, mekanisme: bank tawarkan kustodi, twist: bank kenakan fee pegang bubble",
+      "text": "In 2027, every big bank finally offers Bitcoin custody, and Bitcoin hits $150,000 because the institutions that called it a bubble now charge you a monthly custody fee just to hold the bubble.",
+      "chars": 192
+    },
+    {
+      "id": "v15",
+      "dimension": "gold-ai-prospecting",
+      "notes": "gold $5.000 + AI, mekanisme: AI temukan deposit baru, twist: makin banyak bukti makin sedikit",
+      "text": "In 2027, AI prospectors find gold deposits humans missed for a century, and gold still climbs past $5,000 an ounce because finding more of it only proves how little of it is left to find.",
+      "chars": 187
+    },
+    {
+      "id": "v16",
+      "dimension": "ai-prediction-flip",
+      "notes": "AI-sentris, mekanisme: model prediksi > analis, payoff: pasar ikut ramalan tak terpahami",
+      "text": "In 2027, AI models predict Bitcoin better than any analyst alive, and the market stops listening to humans entirely, moving $180,000 Bitcoin on a forecast no human alive can ever explain.",
+      "chars": 187
+    }
+  ]
+}
