@@ -16,3 +16,7 @@ python3 main.py
 ```
 
 That writes the entry to `/output/entry.txt` — 198 characters, one line, no trailing newline.
+
+## Why this line
+
+The contrast does the work: machines buying dips all day and night while people miss the move entirely. The closing image — waking up already priced out — lands the cost of sleeping through a rally run by agents that never sleep. The entry is deterministic: run it twice and the output file is byte-for-byte the same.
